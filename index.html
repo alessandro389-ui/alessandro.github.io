@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopiverse - Il tuo negozio digitale</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🛒 Shopiverse</h1>
+        <p>Vendi e acquista oggetti digitali e utili online</p>
+    </header>
+
+    <section class="banner">
+        <h2>Benvenuto su Shopiverse!</h2>
+        <p>Scopri le migliori offerte su prodotti digitali e fisici</p>
+    </section>
+
+    <main>
+        <div class="product">
+<div class="product">
+    <img src="https://via.placeholder.com/200" alt="Tastiera Meccanica">
+    <h3>Tastiera Meccanica</h3>
+    <p>€49.99</p>
+    <button onclick="aggiungiAlCarrello('Tastiera Meccanica', 49.99)">Aggiungi al carrello</button>
+</div>
+
+            <img src="https://via.placeholder.com/200" alt="Prodotto 1">
+            <h3>Progetto Grafico PSD</h3>
+            <p>€19.99</p>
+            <button onclick="aggiungiAlCarrello('Progetto Grafico PSD', 19.99)">Aggiungi al carrello</button>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/200" alt="Prodotto 2">
+            <h3>Mouse Wireless</h3>
+            <p>€24.99</p>
+            <button onclick="aggiungiAlCarrello('Mouse Wireless', 24.99)">Aggiungi al carrello</button>
+        </div>
+    </main>
+
+    <section class="carrello">
+        <h2>🛍️ Il tuo carrello</h2>
+        <ul id="carrello-lista"></ul>
+        <p id="totale">Totale: €0.00</p>
+
+        <div class="pagamenti">
+            <h3>Metodi di pagamento:</h3>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa" class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png" alt="Mastercard" class="card">
+            <img src="https://www.paypalobjects.com/webstatic/icon/pp258.png" alt="PayPal" class="card">
+        </div>
+       <div id="paypal-button-container"></div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Shopiverse. Tutti i diritti riservati.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
